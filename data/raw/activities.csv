@@ -1,0 +1,26 @@
+activity_id,name,category
+1,Poterie,Creativite
+2,Couture,Creativite
+3,Dessin,Creativite
+4,Peinture,Creativite
+5,Sculpture,Creativite
+6,Tennis,Sport
+7,Natation,Sport
+8,Escalade,Sport
+9,Badminton,Sport
+10,Course a pied,Sport
+11,Randonnee,Nature
+12,Jardinage,Nature
+13,Botanique,Nature
+14,Observation des oiseaux,Nature
+15,Permaculture,Nature
+16,Theatre,Culture
+17,Musique,Culture
+18,Lecture,Culture
+19,Ecriture,Culture
+20,Cinema,Culture
+21,Yoga,Bien-etre
+22,Meditation,Bien-etre
+23,Relaxation,Bien-etre
+24,Sophrologie,Bien-etre
+25,Tai-chi,Bien-etre
