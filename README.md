@@ -57,6 +57,10 @@ après la génération du modèle V2 pour exécuter la V3.
 Les commandes suivantes doivent être exécutées depuis la racine
 du projet.
 
+Synchronise 
+```bash 
+uv sync
+```
 ### FastAPI
 
 Lancer l'API :
